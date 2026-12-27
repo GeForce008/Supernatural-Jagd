@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0a0908">
+<title>SUPERNATURAL – Die Jagd | Fan-Browsergame</title>
+<meta name="description" content="Inoffizielles Supernatural-Fan-Browsergame: 327 Fälle aus 15 Staffeln, Charakter-Archiv, 3D-Nachtjagd auf Handy und PC.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='none' stroke='%23c9a227' stroke-width='6'/%3E%3Cpath d='M50 12 L60 40 L90 40 L66 58 L75 88 L50 70 L25 88 L34 58 L10 40 L40 40 Z' fill='%23c9a227'/%3E%3C/svg%3E">
+<style>
+:root{--gold:#c9a227;--gold2:#f0d060;--red:#b3202a;--bg:#0a0908;--panel:rgba(18,15,12,.92);--line:rgba(201,162,39,.35);--txt:#ece5d3;--mut:#a89a7d}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--txt);font-family:Georgia,'Times New Roman',serif}
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.vignette{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 52%,rgba(0,0,0,.72) 100%);z-index:3}
+.grain{position:fixed;inset:-50%;pointer-events:none;opacity:.05;z-index:4;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr .45s steps(4) infinite}
+@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-2%,1%)}50%{transform:translate(1%,-2%)}75%{transform:translate(-1%,2%)}100%{transform:translate(0,0)}}
+.screen{position:fixed;inset:0;z-index:10;display:none;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;background:linear-gradient(180deg,rgba(5,4,3,.34),rgba(5,4,3,.82) 80%)}
+.screen.on{display:flex}
+.wrap{width:min(1060px,94vw);margin:0 auto;padding:18px 0 40px}
+.kicker{letter-spacing:.42em;text-transform:uppercase;color:var(--gold);font-size:11px;text-align:center;font-family:Verdana,sans-serif}
+h1.title{margin:6px 0 0;text-align:center;font-size:clamp(38px,9vw,84px);letter-spacing:.14em;font-weight:900;color:#f5edd8;text-shadow:0 0 24px rgba(201,162,39,.45),0 4px 0 #000;line-height:1.02}
+.subtitle{text-align:center;letter-spacing:.55em;text-transform:uppercase;color:var(--red);font-size:clamp(12px,3vw,19px);margin-top:6px;text-shadow:0 0 14px rgba(179,32,42,.8)}
+.devil{width:92px;height:92px;margin:14px auto 2px;display:block;filter:drop-shadow(0 0 12px rgba(201,162,39,.55));animation:spin 46s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tagline{text-align:center;color:var(--mut);font-style:italic;margin:8px auto 4px;max-width:640px;font-size:15px}
+.stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 16px;text-align:center;min-width:104px}
+.stat b{display:block;font-size:24px;color:var(--gold2)}
+.stat span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);font-family:Verdana,sans-serif}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:14px 0}
+.btn{appearance:none;border:1px solid var(--line);background:linear-gradient(180deg,rgba(52,40,22,.94),rgba(24,18,11,.96));color:var(--txt);border-radius:12px;padding:16px 14px;font-family:inherit;font-size:17px;cursor:pointer;text-align:left;transition:.15s;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.btn:hover,.btn:active{border-color:var(--gold);transform:translateY(-1px);box-shadow:0 0 18px rgba(201,162,39,.35)}
+.btn b{display:block;font-size:19px;letter-spacing:.04em}
+.btn small{color:var(--mut);font-size:13px}
+.btn.primary{background:linear-gradient(180deg,#7d1420,#4d0b13);border-color:#e04855}
+.btn:disabled{opacity:.45;pointer-events:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.pill{border:1px solid var(--line);background:var(--panel);color:var(--txt);border-radius:999px;padding:8px 14px;cursor:pointer;font-family:Verdana,sans-serif;font-size:13px}
+.pill.on{background:var(--gold);color:#171106;font-weight:700}
+select,input[type=search]{background:#171310;color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font-size:15px;font-family:inherit}
+input[type=search]{flex:1;min-width:170px}
+h2{letter-spacing:.12em;text-transform:uppercase;font-size:22px;margin:22px 0 8px;color:var(--gold2)}
+.note{color:var(--mut);font-size:13.5px;line-height:1.55}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:11px;margin-top:12px}
+.card{background:var(--panel);border:1px solid rgba(201,162,39,.22);border-radius:12px;padding:13px;cursor:pointer;transition:.15s}
+.card:hover{border-color:var(--gold)}
+.card .code{font-family:Verdana,sans-serif;font-size:11px;letter-spacing:.22em;color:var(--gold)}
+.card h3{margin:4px 0 5px;font-size:17px;line-height:1.25}
+.card p{margin:0;color:var(--mut);font-size:13px;line-height:1.45}
+.card .done{color:#7fc97f;font-weight:700}
+.card.locked{opacity:.5}
+.avatar{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:900;color:#fff;border:2px solid var(--gold);float:left;margin:0 11px 6px 0;text-shadow:0 1px 3px #000}
+.badge{display:inline-block;font-family:Verdana,sans-serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:2px 8px;margin:2px 3px 2px 0;color:var(--gold2)}
+.back{align-self:flex-start;margin:14px 0 0}
+.footer{text-align:center;color:#6f6350;font-size:12px;margin-top:26px;line-height:1.6}
+#hud{position:fixed;inset:0;z-index:8;pointer-events:none;display:none;font-family:Verdana,sans-serif}
+#hud.on{display:block}
+.hudtop{position:absolute;top:calc(env(safe-area-inset-top) + 8px);left:10px;right:10px;display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.hudbox{background:rgba(8,6,4,.72);border:1px solid var(--line);border-radius:10px;padding:7px 11px;font-size:12px;line-height:1.45;max-width:62vw}
+.hudbox b{color:var(--gold2)}
+.bar{height:9px;background:#2a2118;border-radius:99px;overflow:hidden;margin-top:4px;width:150px;max-width:38vw}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#8c1622,#e04855);transition:width .25s}
+.bar.emf i{background:linear-gradient(90deg,#2e7d32,#aee86b)}
+#objective{position:absolute;top:calc(env(safe-area-inset-top) + 86px);left:50%;transform:translateX(-50%);background:rgba(8,6,4,.66);border:1px solid rgba(201,162,39,.25);padding:6px 14px;border-radius:999px;font-size:13px;text-align:center;max-width:92vw}
+#toast{position:absolute;bottom:24%;left:50%;transform:translateX(-50%);background:rgba(10,8,5,.9);border:1px solid var(--gold);border-radius:12px;padding:12px 18px;font-size:15px;text-align:center;max-width:92vw;display:none;box-shadow:0 0 26px rgba(201,162,39,.35)}
+#cross{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:22px;height:22px;opacity:.9}
+#cross:before,#cross:after{content:"";position:absolute;background:rgba(240,208,96,.9);box-shadow:0 0 6px #000}
+#cross:before{left:50%;top:0;width:2px;height:100%;transform:translateX(-50%)}
+#cross:after{top:50%;left:0;height:2px;width:100%;transform:translateY(-50%)}
+.touch{position:absolute;pointer-events:auto;user-select:none;-webkit-user-select:none;touch-action:none}
+#stick{left:18px;bottom:calc(env(safe-area-inset-bottom) + 22px);width:128px;height:128px;border-radius:50%;border:2px solid rgba(236,229,211,.35);background:radial-gradient(circle,rgba(255,255,255,.06),rgba(0,0,0,.35))}
+#knob{position:absolute;left:50%;top:50%;width:54px;height:54px;border-radius:50%;background:rgba(201,162,39,.5);border:2px solid rgba(240,208,96,.8);transform:translate(-50%,-50%)}
+.tbtn{border-radius:50%;border:2px solid rgba(236,229,211,.4);background:rgba(12,9,6,.62);color:var(--txt);font-family:Verdana,sans-serif;font-weight:700;display:flex;align-items:center;justify-content:center;text-align:center}
+.tbtn:active{background:rgba(201,162,39,.55)}
+#btnShoot{right:20px;bottom:calc(env(safe-area-inset-bottom) + 30px);width:92px;height:92px;font-size:15px;border-color:rgba(224,72,85,.8);background:rgba(90,10,18,.62)}
+#btnAct{right:126px;bottom:calc(env(safe-area-inset-bottom) + 18px);width:68px;height:68px;font-size:12px}
+#btnWeapon{right:26px;bottom:calc(env(safe-area-inset-bottom) + 136px);width:68px;height:68px;font-size:11px}
+#btnLight{right:108px;bottom:calc(env(safe-area-inset-bottom) + 104px);width:56px;height:56px;font-size:11px}
+#btnRun{left:158px;bottom:calc(env(safe-area-inset-bottom) + 26px);width:58px;height:58px;font-size:11px}
+#btnPause{position:absolute;top:calc(env(safe-area-inset-top) + 8px);right:10px;pointer-events:auto}
+.iconbtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(8,6,4,.75);color:var(--txt);font-size:19px;cursor:pointer;pointer-events:auto}
+#weaponName{position:absolute;right:14px;bottom:calc(env(safe-area-inset-bottom) + 216px);background:rgba(8,6,4,.7);border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:12px}
+.modal{position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.68);padding:16px}
+.modal.on{display:flex}
+.modal .box{background:var(--panel);border:1px solid var(--gold);border-radius:16px;padding:22px;max-width:560px;width:100%;max-height:88vh;overflow-y:auto;box-shadow:0 0 44px rgba(201,162,39,.3)}
+.modal h2{margin-top:0}
+#loading{position:fixed;inset:0;z-index:30;background:#070605;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:20px}
+#loading .ring{width:74px;height:74px;border-radius:50%;border:3px solid rgba(201,162,39,.25);border-top-color:var(--gold);animation:spin 1s linear infinite}
+@media (max-width:640px){.hudbox{font-size:11px}.bar{width:104px}#objective{top:calc(env(safe-area-inset-top) + 104px);font-size:12px}}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div class="vignette"></div><div class="grain"></div>
+
+<div id="loading"><div class="ring"></div><div style="letter-spacing:.3em">DIE JAGD WIRD GELADEN …</div><div class="note" id="loadMsg">Fälle, Charaktere und Texturen werden vorbereitet.</div></div>
+
+<!-- HAUPTMENÜ -->
+<section class="screen" id="scrMenu"><div class="wrap">
+  <div class="kicker">Inoffizielles Fanprojekt · Für Sanny</div>
+  <svg class="devil" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke="#c9a227" stroke-width="3"/><circle cx="50" cy="50" r="38" fill="none" stroke="#c9a227" stroke-width="1.4"/><path d="M50 14 L60 41 L88 41 L65 58 L74 86 L50 69 L26 86 L35 58 L12 41 L40 41 Z" fill="none" stroke="#f0d060" stroke-width="2.4"/></svg>
+  <h1 class="title">SUPERNATURAL</h1>
+  <div class="subtitle">— Die Jagd —</div>
+  <p class="tagline">„Saving people, hunting things.“ Jede Folge ein Fall. Jede Nacht ein Monster. Finde die Spuren, erkenne die Kreatur, wähle die richtige Waffe.</p>
+  <div class="stats">
+    <div class="stat"><b id="stSeasons">15</b><span>Staffeln</span></div>
+    <div class="stat"><b id="stEpisodes">327</b><span>Fälle</span></div>
+    <div class="stat"><b id="stChars">–</b><span>Charaktere</span></div>
+    <div class="stat"><b id="stDone">0</b><span>Gelöst</span></div>
+    <div class="stat"><b id="stXP">0</b><span>XP · Level <span id="stLvl">1</span></span></div>
+  </div>
+  <div class="menu">
+    <button class="btn primary" id="btnContinue"><b>▶ Kampagne fortsetzen</b><small id="continueInfo">Nächster Fall wird geladen …</small></button>
+    <button class="btn" id="btnArchive"><b>🗂 Fall-Archiv</b><small>Alle 327 Folgen · jede als spielbarer Fall</small></button>
+    <button class="btn" id="btnChars"><b>👥 Charaktere</b><small>Archiv &amp; spielbare Jäger wählen</small></button>
+    <button class="btn" id="btnHow"><b>📖 So spielt man</b><small>Steuerung Handy &amp; PC, Waffen, EMF</small></button>
+  </div>
+  <div class="row" style="justify-content:center">
+    <span class="note">Jäger:</span><select id="selHero" aria-label="Spielbarer Charakter"></select>
+    <span class="note">Grafik:</span>
+    <button class="pill qbtn" data-q="high">Hoch</button>
+    <button class="pill qbtn" data-q="mid">Mittel</button>
+    <button class="pill qbtn" data-q="low">Niedrig</button>
+    <button class="pill" id="btnSound">🔊 Ton an</button>
+  </div>
+  <p class="note" style="text-align:center;margin-top:14px">Handy: linker Joystick laufen · rechts wischen schauen · große Buttons schießen &amp; handeln.<br>PC: WASD + Maus (Klick ins Spiel), Shift rennen, E handeln, F Taschenlampe, Q Waffe, Leertaste/Klick schießen.</p>
+  <div class="footer">Version <span id="ver">1.0.0</span> · Fanprojekt ohne Verbindung zu den Rechteinhabern. Keine Serienbilder, keine Originalmusik – alle Texte, Figuren und Sounds sind eigene Werke, Texturen CC0 (Poly Haven).<br>Episoden-Fakten: TVMaze (Namensnennung). Spielstand wird nur lokal auf diesem Gerät gespeichert.</div>
+</div></section>
+
+<!-- ARCHIV -->
+<section class="screen" id="scrArchive"><div class="wrap">
+  <button class="pill back" data-back>← Hauptmenü</button>
+  <h2>Fall-Archiv · <span id="archCount"></span></h2>
+  <p class="note">Jede der 327 Folgen ist ein spielbarer Fall: Ort, Kreatur, Hinweise und Schwäche werden aus Staffel, Folge und Titel abgeleitet. In der Kampagne schaltest du Folge für Folge frei – im Archiv darfst du jeden Fall frei jagen.</p>
+  <div class="row"><input type="search" id="archSearch" placeholder="Folge suchen, z. B. Baby, Swan Song, S05E22 …"><select id="archSeason"></select></div>
+  <div class="grid" id="archGrid"></div>
+</div></section>
+
+<!-- CHARAKTERE -->
+<section class="screen" id="scrChars"><div class="wrap">
+  <button class="pill back" data-back>← Hauptmenü</button>
+  <h2>Charakter-Archiv · <span id="charCount"></span></h2>
+  <p class="note">Alle wichtigen Figuren der Serie mit Rolle, Staffeln und Fähigkeit – in eigenen Worten beschrieben, ohne Schauspieler-Fotos. Markierte Jäger kannst du selbst spielen.</p>
+  <div class="row"><input type="search" id="charSearch" placeholder="Charakter suchen …"><select id="charFilter"><option value="">Alle Rollen</option></select></div>
+  <div class="grid" id="charGrid"></div>
+</div></section>
+
+<!-- HUD -->
+<div id="hud">
+  <div class="hudtop">
+    <div class="hudbox"><b id="hudCase">Fall</b><br><span id="hudHero"></span><div class="bar"><i id="hpFill" style="width:100%"></i></div>
+    <div class="bar emf"><i id="emfFill" style="width:0%"></i></div><span id="emfTxt">EMF 0.0</span> · <span id="clueTxt">Spuren 0/3</span></div>
+    <button class="iconbtn" id="btnPause" title="Pause / Menü">☰</button>
+  </div>
+  <div id="objective">Finde die Spuren.</div>
+  <div id="cross"></div>
+  <div id="toast"></div>
+  <div id="weaponName">Salzflinte</div>
+  <div class="touch" id="stick"><div id="knob"></div></div>
+  <button class="touch tbtn" id="btnShoot">SCHUSS</button>
+  <button class="touch tbtn" id="btnAct">AKTION</button>
+  <button class="touch tbtn" id="btnWeapon">WAFFE</button>
+  <button class="touch tbtn" id="btnLight">LICHT</button>
+  <button class="touch tbtn" id="btnRun">RENNEN</button>
+</div>
+
+<!-- MODALS -->
+<div class="modal" id="modal"><div class="box" id="modalBox"></div></div>
+
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

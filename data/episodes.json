@@ -1,0 +1,2618 @@
+[
+  {
+    "id": "S01E01",
+    "season": 1,
+    "episode": 1,
+    "title": "Pilot",
+    "airdate": "2005-09-13",
+    "year": 2005
+  },
+  {
+    "id": "S01E02",
+    "season": 1,
+    "episode": 2,
+    "title": "Wendigo",
+    "airdate": "2005-09-20",
+    "year": 2005
+  },
+  {
+    "id": "S01E03",
+    "season": 1,
+    "episode": 3,
+    "title": "Dead in the Water",
+    "airdate": "2005-09-27",
+    "year": 2005
+  },
+  {
+    "id": "S01E04",
+    "season": 1,
+    "episode": 4,
+    "title": "Phantom Traveler",
+    "airdate": "2005-10-04",
+    "year": 2005
+  },
+  {
+    "id": "S01E05",
+    "season": 1,
+    "episode": 5,
+    "title": "Bloody Mary",
+    "airdate": "2005-10-11",
+    "year": 2005
+  },
+  {
+    "id": "S01E06",
+    "season": 1,
+    "episode": 6,
+    "title": "Skin",
+    "airdate": "2005-10-18",
+    "year": 2005
+  },
+  {
+    "id": "S01E07",
+    "season": 1,
+    "episode": 7,
+    "title": "Hook Man",
+    "airdate": "2005-10-25",
+    "year": 2005
+  },
+  {
+    "id": "S01E08",
+    "season": 1,
+    "episode": 8,
+    "title": "Bugs",
+    "airdate": "2005-11-08",
+    "year": 2005
+  },
+  {
+    "id": "S01E09",
+    "season": 1,
+    "episode": 9,
+    "title": "Home",
+    "airdate": "2005-11-15",
+    "year": 2005
+  },
+  {
+    "id": "S01E10",
+    "season": 1,
+    "episode": 10,
+    "title": "Asylum",
+    "airdate": "2005-11-22",
+    "year": 2005
+  },
+  {
+    "id": "S01E11",
+    "season": 1,
+    "episode": 11,
+    "title": "Scarecrow",
+    "airdate": "2006-01-10",
+    "year": 2006
+  },
+  {
+    "id": "S01E12",
+    "season": 1,
+    "episode": 12,
+    "title": "Faith",
+    "airdate": "2006-01-17",
+    "year": 2006
+  },
+  {
+    "id": "S01E13",
+    "season": 1,
+    "episode": 13,
+    "title": "Route 666",
+    "airdate": "2006-01-31",
+    "year": 2006
+  },
+  {
+    "id": "S01E14",
+    "season": 1,
+    "episode": 14,
+    "title": "Nightmare",
+    "airdate": "2006-02-07",
+    "year": 2006
+  },
+  {
+    "id": "S01E15",
+    "season": 1,
+    "episode": 15,
+    "title": "The Benders",
+    "airdate": "2006-02-14",
+    "year": 2006
+  },
+  {
+    "id": "S01E16",
+    "season": 1,
+    "episode": 16,
+    "title": "Shadow",
+    "airdate": "2006-02-28",
+    "year": 2006
+  },
+  {
+    "id": "S01E17",
+    "season": 1,
+    "episode": 17,
+    "title": "Hell House",
+    "airdate": "2006-03-30",
+    "year": 2006
+  },
+  {
+    "id": "S01E18",
+    "season": 1,
+    "episode": 18,
+    "title": "Something Wicked",
+    "airdate": "2006-04-06",
+    "year": 2006
+  },
+  {
+    "id": "S01E19",
+    "season": 1,
+    "episode": 19,
+    "title": "Provenance",
+    "airdate": "2006-04-13",
+    "year": 2006
+  },
+  {
+    "id": "S01E20",
+    "season": 1,
+    "episode": 20,
+    "title": "Dead Man's Blood",
+    "airdate": "2006-04-20",
+    "year": 2006
+  },
+  {
+    "id": "S01E21",
+    "season": 1,
+    "episode": 21,
+    "title": "Salvation",
+    "airdate": "2006-04-27",
+    "year": 2006
+  },
+  {
+    "id": "S01E22",
+    "season": 1,
+    "episode": 22,
+    "title": "Devil's Trap",
+    "airdate": "2006-05-04",
+    "year": 2006
+  },
+  {
+    "id": "S02E01",
+    "season": 2,
+    "episode": 1,
+    "title": "In My Time of Dying",
+    "airdate": "2006-09-28",
+    "year": 2006
+  },
+  {
+    "id": "S02E02",
+    "season": 2,
+    "episode": 2,
+    "title": "Everybody Loves a Clown",
+    "airdate": "2006-10-05",
+    "year": 2006
+  },
+  {
+    "id": "S02E03",
+    "season": 2,
+    "episode": 3,
+    "title": "Bloodlust",
+    "airdate": "2006-10-12",
+    "year": 2006
+  },
+  {
+    "id": "S02E04",
+    "season": 2,
+    "episode": 4,
+    "title": "Children Shouldn't Play with Dead Things",
+    "airdate": "2006-10-19",
+    "year": 2006
+  },
+  {
+    "id": "S02E05",
+    "season": 2,
+    "episode": 5,
+    "title": "Simon Said",
+    "airdate": "2006-10-26",
+    "year": 2006
+  },
+  {
+    "id": "S02E06",
+    "season": 2,
+    "episode": 6,
+    "title": "No Exit",
+    "airdate": "2006-11-02",
+    "year": 2006
+  },
+  {
+    "id": "S02E07",
+    "season": 2,
+    "episode": 7,
+    "title": "The Usual Suspects",
+    "airdate": "2006-11-09",
+    "year": 2006
+  },
+  {
+    "id": "S02E08",
+    "season": 2,
+    "episode": 8,
+    "title": "Crossroad Blues",
+    "airdate": "2006-11-16",
+    "year": 2006
+  },
+  {
+    "id": "S02E09",
+    "season": 2,
+    "episode": 9,
+    "title": "Croatoan",
+    "airdate": "2006-12-07",
+    "year": 2006
+  },
+  {
+    "id": "S02E10",
+    "season": 2,
+    "episode": 10,
+    "title": "Hunted",
+    "airdate": "2007-01-11",
+    "year": 2007
+  },
+  {
+    "id": "S02E11",
+    "season": 2,
+    "episode": 11,
+    "title": "Playthings",
+    "airdate": "2007-01-18",
+    "year": 2007
+  },
+  {
+    "id": "S02E12",
+    "season": 2,
+    "episode": 12,
+    "title": "Nightshifter",
+    "airdate": "2007-01-25",
+    "year": 2007
+  },
+  {
+    "id": "S02E13",
+    "season": 2,
+    "episode": 13,
+    "title": "Houses of the Holy",
+    "airdate": "2007-02-01",
+    "year": 2007
+  },
+  {
+    "id": "S02E14",
+    "season": 2,
+    "episode": 14,
+    "title": "Born Under a Bad Sign",
+    "airdate": "2007-02-08",
+    "year": 2007
+  },
+  {
+    "id": "S02E15",
+    "season": 2,
+    "episode": 15,
+    "title": "Tall Tales",
+    "airdate": "2007-02-15",
+    "year": 2007
+  },
+  {
+    "id": "S02E16",
+    "season": 2,
+    "episode": 16,
+    "title": "Roadkill",
+    "airdate": "2007-03-15",
+    "year": 2007
+  },
+  {
+    "id": "S02E17",
+    "season": 2,
+    "episode": 17,
+    "title": "Heart",
+    "airdate": "2007-03-22",
+    "year": 2007
+  },
+  {
+    "id": "S02E18",
+    "season": 2,
+    "episode": 18,
+    "title": "Hollywood Babylon",
+    "airdate": "2007-04-19",
+    "year": 2007
+  },
+  {
+    "id": "S02E19",
+    "season": 2,
+    "episode": 19,
+    "title": "Folsom Prison Blues",
+    "airdate": "2007-04-26",
+    "year": 2007
+  },
+  {
+    "id": "S02E20",
+    "season": 2,
+    "episode": 20,
+    "title": "What Is and What Should Never Be",
+    "airdate": "2007-05-03",
+    "year": 2007
+  },
+  {
+    "id": "S02E21",
+    "season": 2,
+    "episode": 21,
+    "title": "All Hell Breaks Loose: Part One",
+    "airdate": "2007-05-10",
+    "year": 2007
+  },
+  {
+    "id": "S02E22",
+    "season": 2,
+    "episode": 22,
+    "title": "All Hell Breaks Loose: Part Two",
+    "airdate": "2007-05-17",
+    "year": 2007
+  },
+  {
+    "id": "S03E01",
+    "season": 3,
+    "episode": 1,
+    "title": "The Magnificent Seven",
+    "airdate": "2007-10-04",
+    "year": 2007
+  },
+  {
+    "id": "S03E02",
+    "season": 3,
+    "episode": 2,
+    "title": "The Kids Are Alright",
+    "airdate": "2007-10-11",
+    "year": 2007
+  },
+  {
+    "id": "S03E03",
+    "season": 3,
+    "episode": 3,
+    "title": "Bad Day at Black Rock",
+    "airdate": "2007-10-18",
+    "year": 2007
+  },
+  {
+    "id": "S03E04",
+    "season": 3,
+    "episode": 4,
+    "title": "Sin City",
+    "airdate": "2007-10-25",
+    "year": 2007
+  },
+  {
+    "id": "S03E05",
+    "season": 3,
+    "episode": 5,
+    "title": "Bedtime Stories",
+    "airdate": "2007-11-01",
+    "year": 2007
+  },
+  {
+    "id": "S03E06",
+    "season": 3,
+    "episode": 6,
+    "title": "Red Sky at Morning",
+    "airdate": "2007-11-08",
+    "year": 2007
+  },
+  {
+    "id": "S03E07",
+    "season": 3,
+    "episode": 7,
+    "title": "Fresh Blood",
+    "airdate": "2007-11-15",
+    "year": 2007
+  },
+  {
+    "id": "S03E08",
+    "season": 3,
+    "episode": 8,
+    "title": "A Very Supernatural Christmas",
+    "airdate": "2007-12-13",
+    "year": 2007
+  },
+  {
+    "id": "S03E09",
+    "season": 3,
+    "episode": 9,
+    "title": "Malleus Maleficarum",
+    "airdate": "2008-01-31",
+    "year": 2008
+  },
+  {
+    "id": "S03E10",
+    "season": 3,
+    "episode": 10,
+    "title": "Dream a Little Dream of Me",
+    "airdate": "2008-02-07",
+    "year": 2008
+  },
+  {
+    "id": "S03E11",
+    "season": 3,
+    "episode": 11,
+    "title": "Mystery Spot",
+    "airdate": "2008-02-14",
+    "year": 2008
+  },
+  {
+    "id": "S03E12",
+    "season": 3,
+    "episode": 12,
+    "title": "Jus in Bello",
+    "airdate": "2008-02-21",
+    "year": 2008
+  },
+  {
+    "id": "S03E13",
+    "season": 3,
+    "episode": 13,
+    "title": "Ghostfacers",
+    "airdate": "2008-04-24",
+    "year": 2008
+  },
+  {
+    "id": "S03E14",
+    "season": 3,
+    "episode": 14,
+    "title": "Long Distance Call",
+    "airdate": "2008-05-01",
+    "year": 2008
+  },
+  {
+    "id": "S03E15",
+    "season": 3,
+    "episode": 15,
+    "title": "Time is on My Side",
+    "airdate": "2008-05-08",
+    "year": 2008
+  },
+  {
+    "id": "S03E16",
+    "season": 3,
+    "episode": 16,
+    "title": "No Rest for the Wicked",
+    "airdate": "2008-05-15",
+    "year": 2008
+  },
+  {
+    "id": "S04E01",
+    "season": 4,
+    "episode": 1,
+    "title": "Lazarus Rising",
+    "airdate": "2008-09-18",
+    "year": 2008
+  },
+  {
+    "id": "S04E02",
+    "season": 4,
+    "episode": 2,
+    "title": "Are You There, God? It's Me, Dean Winchester",
+    "airdate": "2008-09-25",
+    "year": 2008
+  },
+  {
+    "id": "S04E03",
+    "season": 4,
+    "episode": 3,
+    "title": "In the Beginning",
+    "airdate": "2008-10-02",
+    "year": 2008
+  },
+  {
+    "id": "S04E04",
+    "season": 4,
+    "episode": 4,
+    "title": "Metamorphosis",
+    "airdate": "2008-10-09",
+    "year": 2008
+  },
+  {
+    "id": "S04E05",
+    "season": 4,
+    "episode": 5,
+    "title": "Monster Movie",
+    "airdate": "2008-10-16",
+    "year": 2008
+  },
+  {
+    "id": "S04E06",
+    "season": 4,
+    "episode": 6,
+    "title": "Yellow Fever",
+    "airdate": "2008-10-23",
+    "year": 2008
+  },
+  {
+    "id": "S04E07",
+    "season": 4,
+    "episode": 7,
+    "title": "It's the Great Pumpkin, Sam Winchester",
+    "airdate": "2008-10-30",
+    "year": 2008
+  },
+  {
+    "id": "S04E08",
+    "season": 4,
+    "episode": 8,
+    "title": "Wishful Thinking",
+    "airdate": "2008-11-06",
+    "year": 2008
+  },
+  {
+    "id": "S04E09",
+    "season": 4,
+    "episode": 9,
+    "title": "I Know What You Did Last Summer",
+    "airdate": "2008-11-13",
+    "year": 2008
+  },
+  {
+    "id": "S04E10",
+    "season": 4,
+    "episode": 10,
+    "title": "Heaven and Hell",
+    "airdate": "2008-11-20",
+    "year": 2008
+  },
+  {
+    "id": "S04E11",
+    "season": 4,
+    "episode": 11,
+    "title": "Family Remains",
+    "airdate": "2009-01-15",
+    "year": 2009
+  },
+  {
+    "id": "S04E12",
+    "season": 4,
+    "episode": 12,
+    "title": "Criss Angel is a Douchebag",
+    "airdate": "2009-01-22",
+    "year": 2009
+  },
+  {
+    "id": "S04E13",
+    "season": 4,
+    "episode": 13,
+    "title": "After School Special",
+    "airdate": "2009-01-29",
+    "year": 2009
+  },
+  {
+    "id": "S04E14",
+    "season": 4,
+    "episode": 14,
+    "title": "Sex and Violence",
+    "airdate": "2009-02-05",
+    "year": 2009
+  },
+  {
+    "id": "S04E15",
+    "season": 4,
+    "episode": 15,
+    "title": "Death Takes a Holiday",
+    "airdate": "2009-03-12",
+    "year": 2009
+  },
+  {
+    "id": "S04E16",
+    "season": 4,
+    "episode": 16,
+    "title": "On the Head of a Pin",
+    "airdate": "2009-03-19",
+    "year": 2009
+  },
+  {
+    "id": "S04E17",
+    "season": 4,
+    "episode": 17,
+    "title": "It's a Terrible Life",
+    "airdate": "2009-03-26",
+    "year": 2009
+  },
+  {
+    "id": "S04E18",
+    "season": 4,
+    "episode": 18,
+    "title": "The Monster at the End of This Book",
+    "airdate": "2009-04-02",
+    "year": 2009
+  },
+  {
+    "id": "S04E19",
+    "season": 4,
+    "episode": 19,
+    "title": "Jump the Shark",
+    "airdate": "2009-04-23",
+    "year": 2009
+  },
+  {
+    "id": "S04E20",
+    "season": 4,
+    "episode": 20,
+    "title": "The Rapture",
+    "airdate": "2009-04-30",
+    "year": 2009
+  },
+  {
+    "id": "S04E21",
+    "season": 4,
+    "episode": 21,
+    "title": "When the Levee Breaks",
+    "airdate": "2009-05-07",
+    "year": 2009
+  },
+  {
+    "id": "S04E22",
+    "season": 4,
+    "episode": 22,
+    "title": "Lucifer Rising",
+    "airdate": "2009-05-14",
+    "year": 2009
+  },
+  {
+    "id": "S05E01",
+    "season": 5,
+    "episode": 1,
+    "title": "Sympathy for the Devil",
+    "airdate": "2009-09-10",
+    "year": 2009
+  },
+  {
+    "id": "S05E02",
+    "season": 5,
+    "episode": 2,
+    "title": "Good God, Y'all!",
+    "airdate": "2009-09-17",
+    "year": 2009
+  },
+  {
+    "id": "S05E03",
+    "season": 5,
+    "episode": 3,
+    "title": "Free to Be You and Me",
+    "airdate": "2009-09-24",
+    "year": 2009
+  },
+  {
+    "id": "S05E04",
+    "season": 5,
+    "episode": 4,
+    "title": "The End",
+    "airdate": "2009-10-01",
+    "year": 2009
+  },
+  {
+    "id": "S05E05",
+    "season": 5,
+    "episode": 5,
+    "title": "Fallen Idols",
+    "airdate": "2009-10-08",
+    "year": 2009
+  },
+  {
+    "id": "S05E06",
+    "season": 5,
+    "episode": 6,
+    "title": "I Believe the Children are Our Future",
+    "airdate": "2009-10-15",
+    "year": 2009
+  },
+  {
+    "id": "S05E07",
+    "season": 5,
+    "episode": 7,
+    "title": "The Curious Case of Dean Winchester",
+    "airdate": "2009-10-29",
+    "year": 2009
+  },
+  {
+    "id": "S05E08",
+    "season": 5,
+    "episode": 8,
+    "title": "Changing Channels",
+    "airdate": "2009-11-05",
+    "year": 2009
+  },
+  {
+    "id": "S05E09",
+    "season": 5,
+    "episode": 9,
+    "title": "The Real Ghostbusters",
+    "airdate": "2009-11-12",
+    "year": 2009
+  },
+  {
+    "id": "S05E10",
+    "season": 5,
+    "episode": 10,
+    "title": "Abandon All Hope...",
+    "airdate": "2009-11-19",
+    "year": 2009
+  },
+  {
+    "id": "S05E11",
+    "season": 5,
+    "episode": 11,
+    "title": "Sam, Interrupted",
+    "airdate": "2010-01-21",
+    "year": 2010
+  },
+  {
+    "id": "S05E12",
+    "season": 5,
+    "episode": 12,
+    "title": "Swap Meat",
+    "airdate": "2010-01-28",
+    "year": 2010
+  },
+  {
+    "id": "S05E13",
+    "season": 5,
+    "episode": 13,
+    "title": "The Song Remains the Same",
+    "airdate": "2010-02-04",
+    "year": 2010
+  },
+  {
+    "id": "S05E14",
+    "season": 5,
+    "episode": 14,
+    "title": "My Bloody Valentine",
+    "airdate": "2010-02-11",
+    "year": 2010
+  },
+  {
+    "id": "S05E15",
+    "season": 5,
+    "episode": 15,
+    "title": "Dead Men Don't Wear Plaid",
+    "airdate": "2010-03-25",
+    "year": 2010
+  },
+  {
+    "id": "S05E16",
+    "season": 5,
+    "episode": 16,
+    "title": "Dark Side of the Moon",
+    "airdate": "2010-04-01",
+    "year": 2010
+  },
+  {
+    "id": "S05E17",
+    "season": 5,
+    "episode": 17,
+    "title": "99 Problems",
+    "airdate": "2010-04-08",
+    "year": 2010
+  },
+  {
+    "id": "S05E18",
+    "season": 5,
+    "episode": 18,
+    "title": "Point of No Return",
+    "airdate": "2010-04-15",
+    "year": 2010
+  },
+  {
+    "id": "S05E19",
+    "season": 5,
+    "episode": 19,
+    "title": "Hammer of the Gods",
+    "airdate": "2010-04-22",
+    "year": 2010
+  },
+  {
+    "id": "S05E20",
+    "season": 5,
+    "episode": 20,
+    "title": "The Devil You Know",
+    "airdate": "2010-04-29",
+    "year": 2010
+  },
+  {
+    "id": "S05E21",
+    "season": 5,
+    "episode": 21,
+    "title": "Two Minutes to Midnight",
+    "airdate": "2010-05-06",
+    "year": 2010
+  },
+  {
+    "id": "S05E22",
+    "season": 5,
+    "episode": 22,
+    "title": "Swan Song",
+    "airdate": "2010-05-13",
+    "year": 2010
+  },
+  {
+    "id": "S06E01",
+    "season": 6,
+    "episode": 1,
+    "title": "Exile on Main St.",
+    "airdate": "2010-09-24",
+    "year": 2010
+  },
+  {
+    "id": "S06E02",
+    "season": 6,
+    "episode": 2,
+    "title": "Two and a Half Men",
+    "airdate": "2010-10-01",
+    "year": 2010
+  },
+  {
+    "id": "S06E03",
+    "season": 6,
+    "episode": 3,
+    "title": "The Third Man",
+    "airdate": "2010-10-08",
+    "year": 2010
+  },
+  {
+    "id": "S06E04",
+    "season": 6,
+    "episode": 4,
+    "title": "Weekend at Bobby's",
+    "airdate": "2010-10-15",
+    "year": 2010
+  },
+  {
+    "id": "S06E05",
+    "season": 6,
+    "episode": 5,
+    "title": "Live Free or Twihard",
+    "airdate": "2010-10-22",
+    "year": 2010
+  },
+  {
+    "id": "S06E06",
+    "season": 6,
+    "episode": 6,
+    "title": "You Can't Handle the Truth",
+    "airdate": "2010-10-29",
+    "year": 2010
+  },
+  {
+    "id": "S06E07",
+    "season": 6,
+    "episode": 7,
+    "title": "Family Matters",
+    "airdate": "2010-11-05",
+    "year": 2010
+  },
+  {
+    "id": "S06E08",
+    "season": 6,
+    "episode": 8,
+    "title": "All Dogs Go to Heaven",
+    "airdate": "2010-11-12",
+    "year": 2010
+  },
+  {
+    "id": "S06E09",
+    "season": 6,
+    "episode": 9,
+    "title": "Clap Your Hands If You Believe",
+    "airdate": "2010-11-19",
+    "year": 2010
+  },
+  {
+    "id": "S06E10",
+    "season": 6,
+    "episode": 10,
+    "title": "Caged Heat",
+    "airdate": "2010-12-03",
+    "year": 2010
+  },
+  {
+    "id": "S06E11",
+    "season": 6,
+    "episode": 11,
+    "title": "Appointment in Samarra",
+    "airdate": "2010-12-10",
+    "year": 2010
+  },
+  {
+    "id": "S06E12",
+    "season": 6,
+    "episode": 12,
+    "title": "Like a Virgin",
+    "airdate": "2011-02-04",
+    "year": 2011
+  },
+  {
+    "id": "S06E13",
+    "season": 6,
+    "episode": 13,
+    "title": "Unforgiven",
+    "airdate": "2011-02-11",
+    "year": 2011
+  },
+  {
+    "id": "S06E14",
+    "season": 6,
+    "episode": 14,
+    "title": "Mannequin 3: The Reckoning",
+    "airdate": "2011-02-18",
+    "year": 2011
+  },
+  {
+    "id": "S06E15",
+    "season": 6,
+    "episode": 15,
+    "title": "The French Mistake",
+    "airdate": "2011-02-25",
+    "year": 2011
+  },
+  {
+    "id": "S06E16",
+    "season": 6,
+    "episode": 16,
+    "title": "And Then There Were None",
+    "airdate": "2011-03-04",
+    "year": 2011
+  },
+  {
+    "id": "S06E17",
+    "season": 6,
+    "episode": 17,
+    "title": "My Heart Will Go On",
+    "airdate": "2011-04-15",
+    "year": 2011
+  },
+  {
+    "id": "S06E18",
+    "season": 6,
+    "episode": 18,
+    "title": "Frontierland",
+    "airdate": "2011-04-22",
+    "year": 2011
+  },
+  {
+    "id": "S06E19",
+    "season": 6,
+    "episode": 19,
+    "title": "Mommy Dearest",
+    "airdate": "2011-04-29",
+    "year": 2011
+  },
+  {
+    "id": "S06E20",
+    "season": 6,
+    "episode": 20,
+    "title": "The Man Who Would Be King",
+    "airdate": "2011-05-06",
+    "year": 2011
+  },
+  {
+    "id": "S06E21",
+    "season": 6,
+    "episode": 21,
+    "title": "Let It Bleed",
+    "airdate": "2011-05-20",
+    "year": 2011
+  },
+  {
+    "id": "S06E22",
+    "season": 6,
+    "episode": 22,
+    "title": "The Man Who Knew Too Much",
+    "airdate": "2011-05-20",
+    "year": 2011
+  },
+  {
+    "id": "S07E01",
+    "season": 7,
+    "episode": 1,
+    "title": "Meet the New Boss",
+    "airdate": "2011-09-23",
+    "year": 2011
+  },
+  {
+    "id": "S07E02",
+    "season": 7,
+    "episode": 2,
+    "title": "Hello, Cruel World",
+    "airdate": "2011-09-30",
+    "year": 2011
+  },
+  {
+    "id": "S07E03",
+    "season": 7,
+    "episode": 3,
+    "title": "The Girl Next Door",
+    "airdate": "2011-10-07",
+    "year": 2011
+  },
+  {
+    "id": "S07E04",
+    "season": 7,
+    "episode": 4,
+    "title": "Defending Your Life",
+    "airdate": "2011-10-14",
+    "year": 2011
+  },
+  {
+    "id": "S07E05",
+    "season": 7,
+    "episode": 5,
+    "title": "Shut Up, Dr. Phil",
+    "airdate": "2011-10-21",
+    "year": 2011
+  },
+  {
+    "id": "S07E06",
+    "season": 7,
+    "episode": 6,
+    "title": "Slash Fiction",
+    "airdate": "2011-10-28",
+    "year": 2011
+  },
+  {
+    "id": "S07E07",
+    "season": 7,
+    "episode": 7,
+    "title": "The Mentalists",
+    "airdate": "2011-11-04",
+    "year": 2011
+  },
+  {
+    "id": "S07E08",
+    "season": 7,
+    "episode": 8,
+    "title": "Season 7, Time for a Wedding!",
+    "airdate": "2011-11-11",
+    "year": 2011
+  },
+  {
+    "id": "S07E09",
+    "season": 7,
+    "episode": 9,
+    "title": "How to Win Friends and Influence Monsters",
+    "airdate": "2011-11-18",
+    "year": 2011
+  },
+  {
+    "id": "S07E10",
+    "season": 7,
+    "episode": 10,
+    "title": "Death's Door",
+    "airdate": "2011-12-02",
+    "year": 2011
+  },
+  {
+    "id": "S07E11",
+    "season": 7,
+    "episode": 11,
+    "title": "Adventures in Babysitting",
+    "airdate": "2012-01-06",
+    "year": 2012
+  },
+  {
+    "id": "S07E12",
+    "season": 7,
+    "episode": 12,
+    "title": "Time After Time",
+    "airdate": "2012-01-13",
+    "year": 2012
+  },
+  {
+    "id": "S07E13",
+    "season": 7,
+    "episode": 13,
+    "title": "The Slice Girls",
+    "airdate": "2012-02-03",
+    "year": 2012
+  },
+  {
+    "id": "S07E14",
+    "season": 7,
+    "episode": 14,
+    "title": "Plucky Pennywhistle's Magical Menagerie",
+    "airdate": "2012-02-10",
+    "year": 2012
+  },
+  {
+    "id": "S07E15",
+    "season": 7,
+    "episode": 15,
+    "title": "Repo Man",
+    "airdate": "2012-02-17",
+    "year": 2012
+  },
+  {
+    "id": "S07E16",
+    "season": 7,
+    "episode": 16,
+    "title": "Out with the Old",
+    "airdate": "2012-03-16",
+    "year": 2012
+  },
+  {
+    "id": "S07E17",
+    "season": 7,
+    "episode": 17,
+    "title": "The Born-Again Identity",
+    "airdate": "2012-03-23",
+    "year": 2012
+  },
+  {
+    "id": "S07E18",
+    "season": 7,
+    "episode": 18,
+    "title": "Party On, Garth",
+    "airdate": "2012-03-30",
+    "year": 2012
+  },
+  {
+    "id": "S07E19",
+    "season": 7,
+    "episode": 19,
+    "title": "Of Grave Importance",
+    "airdate": "2012-04-20",
+    "year": 2012
+  },
+  {
+    "id": "S07E20",
+    "season": 7,
+    "episode": 20,
+    "title": "The Girl with the Dungeons and Dragons Tattoo",
+    "airdate": "2012-04-27",
+    "year": 2012
+  },
+  {
+    "id": "S07E21",
+    "season": 7,
+    "episode": 21,
+    "title": "Reading is Fundamental",
+    "airdate": "2012-05-04",
+    "year": 2012
+  },
+  {
+    "id": "S07E22",
+    "season": 7,
+    "episode": 22,
+    "title": "There Will Be Blood",
+    "airdate": "2012-05-11",
+    "year": 2012
+  },
+  {
+    "id": "S07E23",
+    "season": 7,
+    "episode": 23,
+    "title": "Survival of the Fittest",
+    "airdate": "2012-05-18",
+    "year": 2012
+  },
+  {
+    "id": "S08E01",
+    "season": 8,
+    "episode": 1,
+    "title": "We Need to Talk About Kevin",
+    "airdate": "2012-10-03",
+    "year": 2012
+  },
+  {
+    "id": "S08E02",
+    "season": 8,
+    "episode": 2,
+    "title": "What's Up, Tiger Mommy?",
+    "airdate": "2012-10-10",
+    "year": 2012
+  },
+  {
+    "id": "S08E03",
+    "season": 8,
+    "episode": 3,
+    "title": "Heartache",
+    "airdate": "2012-10-17",
+    "year": 2012
+  },
+  {
+    "id": "S08E04",
+    "season": 8,
+    "episode": 4,
+    "title": "Bitten",
+    "airdate": "2012-10-24",
+    "year": 2012
+  },
+  {
+    "id": "S08E05",
+    "season": 8,
+    "episode": 5,
+    "title": "Blood Brother",
+    "airdate": "2012-10-31",
+    "year": 2012
+  },
+  {
+    "id": "S08E06",
+    "season": 8,
+    "episode": 6,
+    "title": "Southern Comfort",
+    "airdate": "2012-11-07",
+    "year": 2012
+  },
+  {
+    "id": "S08E07",
+    "season": 8,
+    "episode": 7,
+    "title": "A Little Slice of Kevin",
+    "airdate": "2012-11-14",
+    "year": 2012
+  },
+  {
+    "id": "S08E08",
+    "season": 8,
+    "episode": 8,
+    "title": "Hunteri Heroici",
+    "airdate": "2012-11-28",
+    "year": 2012
+  },
+  {
+    "id": "S08E09",
+    "season": 8,
+    "episode": 9,
+    "title": "Citizen Fang",
+    "airdate": "2012-12-05",
+    "year": 2012
+  },
+  {
+    "id": "S08E10",
+    "season": 8,
+    "episode": 10,
+    "title": "Torn and Frayed",
+    "airdate": "2013-01-16",
+    "year": 2013
+  },
+  {
+    "id": "S08E11",
+    "season": 8,
+    "episode": 11,
+    "title": "LARP and the Real Girl",
+    "airdate": "2013-01-23",
+    "year": 2013
+  },
+  {
+    "id": "S08E12",
+    "season": 8,
+    "episode": 12,
+    "title": "As Time Goes By",
+    "airdate": "2013-01-30",
+    "year": 2013
+  },
+  {
+    "id": "S08E13",
+    "season": 8,
+    "episode": 13,
+    "title": "Everybody Hates Hitler",
+    "airdate": "2013-02-06",
+    "year": 2013
+  },
+  {
+    "id": "S08E14",
+    "season": 8,
+    "episode": 14,
+    "title": "Trial and Error",
+    "airdate": "2013-02-13",
+    "year": 2013
+  },
+  {
+    "id": "S08E15",
+    "season": 8,
+    "episode": 15,
+    "title": "Man's Best Friend with Benefits",
+    "airdate": "2013-02-20",
+    "year": 2013
+  },
+  {
+    "id": "S08E16",
+    "season": 8,
+    "episode": 16,
+    "title": "Remember the Titans",
+    "airdate": "2013-02-27",
+    "year": 2013
+  },
+  {
+    "id": "S08E17",
+    "season": 8,
+    "episode": 17,
+    "title": "Goodbye Stranger",
+    "airdate": "2013-03-20",
+    "year": 2013
+  },
+  {
+    "id": "S08E18",
+    "season": 8,
+    "episode": 18,
+    "title": "Freaks and Geeks",
+    "airdate": "2013-03-27",
+    "year": 2013
+  },
+  {
+    "id": "S08E19",
+    "season": 8,
+    "episode": 19,
+    "title": "Taxi Driver",
+    "airdate": "2013-04-03",
+    "year": 2013
+  },
+  {
+    "id": "S08E20",
+    "season": 8,
+    "episode": 20,
+    "title": "Pac-Man Fever",
+    "airdate": "2013-04-24",
+    "year": 2013
+  },
+  {
+    "id": "S08E21",
+    "season": 8,
+    "episode": 21,
+    "title": "The Great Escapist",
+    "airdate": "2013-05-01",
+    "year": 2013
+  },
+  {
+    "id": "S08E22",
+    "season": 8,
+    "episode": 22,
+    "title": "Clip Show",
+    "airdate": "2013-05-08",
+    "year": 2013
+  },
+  {
+    "id": "S08E23",
+    "season": 8,
+    "episode": 23,
+    "title": "Sacrifice",
+    "airdate": "2013-05-15",
+    "year": 2013
+  },
+  {
+    "id": "S09E01",
+    "season": 9,
+    "episode": 1,
+    "title": "I Think I'm Gonna Like It Here",
+    "airdate": "2013-10-08",
+    "year": 2013
+  },
+  {
+    "id": "S09E02",
+    "season": 9,
+    "episode": 2,
+    "title": "Devil May Care",
+    "airdate": "2013-10-15",
+    "year": 2013
+  },
+  {
+    "id": "S09E03",
+    "season": 9,
+    "episode": 3,
+    "title": "I'm No Angel",
+    "airdate": "2013-10-22",
+    "year": 2013
+  },
+  {
+    "id": "S09E04",
+    "season": 9,
+    "episode": 4,
+    "title": "Slumber Party",
+    "airdate": "2013-10-29",
+    "year": 2013
+  },
+  {
+    "id": "S09E05",
+    "season": 9,
+    "episode": 5,
+    "title": "Dog Dean Afternoon",
+    "airdate": "2013-11-05",
+    "year": 2013
+  },
+  {
+    "id": "S09E06",
+    "season": 9,
+    "episode": 6,
+    "title": "Heaven Can't Wait",
+    "airdate": "2013-11-12",
+    "year": 2013
+  },
+  {
+    "id": "S09E07",
+    "season": 9,
+    "episode": 7,
+    "title": "Bad Boys",
+    "airdate": "2013-11-19",
+    "year": 2013
+  },
+  {
+    "id": "S09E08",
+    "season": 9,
+    "episode": 8,
+    "title": "Rock and a Hard Place",
+    "airdate": "2013-11-26",
+    "year": 2013
+  },
+  {
+    "id": "S09E09",
+    "season": 9,
+    "episode": 9,
+    "title": "Holy Terror",
+    "airdate": "2013-12-03",
+    "year": 2013
+  },
+  {
+    "id": "S09E10",
+    "season": 9,
+    "episode": 10,
+    "title": "Road Trip",
+    "airdate": "2014-01-14",
+    "year": 2014
+  },
+  {
+    "id": "S09E11",
+    "season": 9,
+    "episode": 11,
+    "title": "First Born",
+    "airdate": "2014-01-21",
+    "year": 2014
+  },
+  {
+    "id": "S09E12",
+    "season": 9,
+    "episode": 12,
+    "title": "Sharp Teeth",
+    "airdate": "2014-01-28",
+    "year": 2014
+  },
+  {
+    "id": "S09E13",
+    "season": 9,
+    "episode": 13,
+    "title": "The Purge",
+    "airdate": "2014-02-04",
+    "year": 2014
+  },
+  {
+    "id": "S09E14",
+    "season": 9,
+    "episode": 14,
+    "title": "Captives",
+    "airdate": "2014-02-25",
+    "year": 2014
+  },
+  {
+    "id": "S09E15",
+    "season": 9,
+    "episode": 15,
+    "title": "#thinman",
+    "airdate": "2014-03-04",
+    "year": 2014
+  },
+  {
+    "id": "S09E16",
+    "season": 9,
+    "episode": 16,
+    "title": "Blade Runners",
+    "airdate": "2014-03-18",
+    "year": 2014
+  },
+  {
+    "id": "S09E17",
+    "season": 9,
+    "episode": 17,
+    "title": "Mother's Little Helper",
+    "airdate": "2014-03-25",
+    "year": 2014
+  },
+  {
+    "id": "S09E18",
+    "season": 9,
+    "episode": 18,
+    "title": "Meta Fiction",
+    "airdate": "2014-04-15",
+    "year": 2014
+  },
+  {
+    "id": "S09E19",
+    "season": 9,
+    "episode": 19,
+    "title": "Alex Annie Alexis Ann",
+    "airdate": "2014-04-22",
+    "year": 2014
+  },
+  {
+    "id": "S09E20",
+    "season": 9,
+    "episode": 20,
+    "title": "Bloodlines",
+    "airdate": "2014-04-29",
+    "year": 2014
+  },
+  {
+    "id": "S09E21",
+    "season": 9,
+    "episode": 21,
+    "title": "King of the Damned",
+    "airdate": "2014-05-06",
+    "year": 2014
+  },
+  {
+    "id": "S09E22",
+    "season": 9,
+    "episode": 22,
+    "title": "Stairway to Heaven",
+    "airdate": "2014-05-13",
+    "year": 2014
+  },
+  {
+    "id": "S09E23",
+    "season": 9,
+    "episode": 23,
+    "title": "Do You Believe in Miracles?",
+    "airdate": "2014-05-20",
+    "year": 2014
+  },
+  {
+    "id": "S10E01",
+    "season": 10,
+    "episode": 1,
+    "title": "Black",
+    "airdate": "2014-10-07",
+    "year": 2014
+  },
+  {
+    "id": "S10E02",
+    "season": 10,
+    "episode": 2,
+    "title": "Reichenbach",
+    "airdate": "2014-10-14",
+    "year": 2014
+  },
+  {
+    "id": "S10E03",
+    "season": 10,
+    "episode": 3,
+    "title": "Soul Survivor",
+    "airdate": "2014-10-21",
+    "year": 2014
+  },
+  {
+    "id": "S10E04",
+    "season": 10,
+    "episode": 4,
+    "title": "Paper Moon",
+    "airdate": "2014-10-28",
+    "year": 2014
+  },
+  {
+    "id": "S10E05",
+    "season": 10,
+    "episode": 5,
+    "title": "Fan Fiction",
+    "airdate": "2014-11-11",
+    "year": 2014
+  },
+  {
+    "id": "S10E06",
+    "season": 10,
+    "episode": 6,
+    "title": "Ask Jeeves",
+    "airdate": "2014-11-18",
+    "year": 2014
+  },
+  {
+    "id": "S10E07",
+    "season": 10,
+    "episode": 7,
+    "title": "Girls, Girls, Girls",
+    "airdate": "2014-11-25",
+    "year": 2014
+  },
+  {
+    "id": "S10E08",
+    "season": 10,
+    "episode": 8,
+    "title": "Hibbing 911",
+    "airdate": "2014-12-02",
+    "year": 2014
+  },
+  {
+    "id": "S10E09",
+    "season": 10,
+    "episode": 9,
+    "title": "The Things We Left Behind",
+    "airdate": "2014-12-09",
+    "year": 2014
+  },
+  {
+    "id": "S10E10",
+    "season": 10,
+    "episode": 10,
+    "title": "The Hunter Games",
+    "airdate": "2015-01-20",
+    "year": 2015
+  },
+  {
+    "id": "S10E11",
+    "season": 10,
+    "episode": 11,
+    "title": "There's No Place Like Home",
+    "airdate": "2015-01-27",
+    "year": 2015
+  },
+  {
+    "id": "S10E12",
+    "season": 10,
+    "episode": 12,
+    "title": "About a Boy",
+    "airdate": "2015-02-03",
+    "year": 2015
+  },
+  {
+    "id": "S10E13",
+    "season": 10,
+    "episode": 13,
+    "title": "Halt & Catch Fire",
+    "airdate": "2015-02-10",
+    "year": 2015
+  },
+  {
+    "id": "S10E14",
+    "season": 10,
+    "episode": 14,
+    "title": "The Executioner's Song",
+    "airdate": "2015-02-17",
+    "year": 2015
+  },
+  {
+    "id": "S10E15",
+    "season": 10,
+    "episode": 15,
+    "title": "The Things They Carried",
+    "airdate": "2015-03-18",
+    "year": 2015
+  },
+  {
+    "id": "S10E16",
+    "season": 10,
+    "episode": 16,
+    "title": "Paint It Black",
+    "airdate": "2015-03-25",
+    "year": 2015
+  },
+  {
+    "id": "S10E17",
+    "season": 10,
+    "episode": 17,
+    "title": "Inside Man",
+    "airdate": "2015-04-01",
+    "year": 2015
+  },
+  {
+    "id": "S10E18",
+    "season": 10,
+    "episode": 18,
+    "title": "Book of the Damned",
+    "airdate": "2015-04-15",
+    "year": 2015
+  },
+  {
+    "id": "S10E19",
+    "season": 10,
+    "episode": 19,
+    "title": "The Werther Project",
+    "airdate": "2015-04-22",
+    "year": 2015
+  },
+  {
+    "id": "S10E20",
+    "season": 10,
+    "episode": 20,
+    "title": "Angel Heart",
+    "airdate": "2015-04-29",
+    "year": 2015
+  },
+  {
+    "id": "S10E21",
+    "season": 10,
+    "episode": 21,
+    "title": "Dark Dynasty",
+    "airdate": "2015-05-06",
+    "year": 2015
+  },
+  {
+    "id": "S10E22",
+    "season": 10,
+    "episode": 22,
+    "title": "The Prisoner",
+    "airdate": "2015-05-13",
+    "year": 2015
+  },
+  {
+    "id": "S10E23",
+    "season": 10,
+    "episode": 23,
+    "title": "Brother's Keeper",
+    "airdate": "2015-05-20",
+    "year": 2015
+  },
+  {
+    "id": "S11E01",
+    "season": 11,
+    "episode": 1,
+    "title": "Out of the Darkness, Into the Fire",
+    "airdate": "2015-10-07",
+    "year": 2015
+  },
+  {
+    "id": "S11E02",
+    "season": 11,
+    "episode": 2,
+    "title": "Form and Void",
+    "airdate": "2015-10-14",
+    "year": 2015
+  },
+  {
+    "id": "S11E03",
+    "season": 11,
+    "episode": 3,
+    "title": "The Bad Seed",
+    "airdate": "2015-10-21",
+    "year": 2015
+  },
+  {
+    "id": "S11E04",
+    "season": 11,
+    "episode": 4,
+    "title": "Baby",
+    "airdate": "2015-10-28",
+    "year": 2015
+  },
+  {
+    "id": "S11E05",
+    "season": 11,
+    "episode": 5,
+    "title": "Thin Lizzie",
+    "airdate": "2015-11-04",
+    "year": 2015
+  },
+  {
+    "id": "S11E06",
+    "season": 11,
+    "episode": 6,
+    "title": "Our Little World",
+    "airdate": "2015-11-11",
+    "year": 2015
+  },
+  {
+    "id": "S11E07",
+    "season": 11,
+    "episode": 7,
+    "title": "Plush",
+    "airdate": "2015-11-18",
+    "year": 2015
+  },
+  {
+    "id": "S11E08",
+    "season": 11,
+    "episode": 8,
+    "title": "Just My Imagination",
+    "airdate": "2015-12-02",
+    "year": 2015
+  },
+  {
+    "id": "S11E09",
+    "season": 11,
+    "episode": 9,
+    "title": "O Brother Where Art Thou?",
+    "airdate": "2015-12-09",
+    "year": 2015
+  },
+  {
+    "id": "S11E10",
+    "season": 11,
+    "episode": 10,
+    "title": "The Devil in the Details",
+    "airdate": "2016-01-20",
+    "year": 2016
+  },
+  {
+    "id": "S11E11",
+    "season": 11,
+    "episode": 11,
+    "title": "Into the Mystic",
+    "airdate": "2016-01-27",
+    "year": 2016
+  },
+  {
+    "id": "S11E12",
+    "season": 11,
+    "episode": 12,
+    "title": "Don't You Forget About Me",
+    "airdate": "2016-02-03",
+    "year": 2016
+  },
+  {
+    "id": "S11E13",
+    "season": 11,
+    "episode": 13,
+    "title": "Love Hurts",
+    "airdate": "2016-02-10",
+    "year": 2016
+  },
+  {
+    "id": "S11E14",
+    "season": 11,
+    "episode": 14,
+    "title": "The Vessel",
+    "airdate": "2016-02-17",
+    "year": 2016
+  },
+  {
+    "id": "S11E15",
+    "season": 11,
+    "episode": 15,
+    "title": "Beyond the Mat",
+    "airdate": "2016-02-24",
+    "year": 2016
+  },
+  {
+    "id": "S11E16",
+    "season": 11,
+    "episode": 16,
+    "title": "Safe House",
+    "airdate": "2016-03-23",
+    "year": 2016
+  },
+  {
+    "id": "S11E17",
+    "season": 11,
+    "episode": 17,
+    "title": "Red Meat",
+    "airdate": "2016-03-30",
+    "year": 2016
+  },
+  {
+    "id": "S11E18",
+    "season": 11,
+    "episode": 18,
+    "title": "Hell's Angel",
+    "airdate": "2016-04-06",
+    "year": 2016
+  },
+  {
+    "id": "S11E19",
+    "season": 11,
+    "episode": 19,
+    "title": "The Chitters",
+    "airdate": "2016-04-27",
+    "year": 2016
+  },
+  {
+    "id": "S11E20",
+    "season": 11,
+    "episode": 20,
+    "title": "Don't Call Me Shurley",
+    "airdate": "2016-05-04",
+    "year": 2016
+  },
+  {
+    "id": "S11E21",
+    "season": 11,
+    "episode": 21,
+    "title": "All in the Family",
+    "airdate": "2016-05-11",
+    "year": 2016
+  },
+  {
+    "id": "S11E22",
+    "season": 11,
+    "episode": 22,
+    "title": "We Happy Few",
+    "airdate": "2016-05-18",
+    "year": 2016
+  },
+  {
+    "id": "S11E23",
+    "season": 11,
+    "episode": 23,
+    "title": "Alpha and Omega",
+    "airdate": "2016-05-25",
+    "year": 2016
+  },
+  {
+    "id": "S12E01",
+    "season": 12,
+    "episode": 1,
+    "title": "Keep Calm and Carry On",
+    "airdate": "2016-10-13",
+    "year": 2016
+  },
+  {
+    "id": "S12E02",
+    "season": 12,
+    "episode": 2,
+    "title": "Mamma Mia",
+    "airdate": "2016-10-20",
+    "year": 2016
+  },
+  {
+    "id": "S12E03",
+    "season": 12,
+    "episode": 3,
+    "title": "The Foundry",
+    "airdate": "2016-10-27",
+    "year": 2016
+  },
+  {
+    "id": "S12E04",
+    "season": 12,
+    "episode": 4,
+    "title": "American Nightmare",
+    "airdate": "2016-11-03",
+    "year": 2016
+  },
+  {
+    "id": "S12E05",
+    "season": 12,
+    "episode": 5,
+    "title": "The One You've Been Waiting For",
+    "airdate": "2016-11-10",
+    "year": 2016
+  },
+  {
+    "id": "S12E06",
+    "season": 12,
+    "episode": 6,
+    "title": "Celebrating the Life of Asa Fox",
+    "airdate": "2016-11-17",
+    "year": 2016
+  },
+  {
+    "id": "S12E07",
+    "season": 12,
+    "episode": 7,
+    "title": "Rock Never Dies",
+    "airdate": "2016-12-01",
+    "year": 2016
+  },
+  {
+    "id": "S12E08",
+    "season": 12,
+    "episode": 8,
+    "title": "LOTUS",
+    "airdate": "2016-12-08",
+    "year": 2016
+  },
+  {
+    "id": "S12E09",
+    "season": 12,
+    "episode": 9,
+    "title": "First Blood",
+    "airdate": "2017-01-26",
+    "year": 2017
+  },
+  {
+    "id": "S12E10",
+    "season": 12,
+    "episode": 10,
+    "title": "Lily Sunder Has Some Regrets",
+    "airdate": "2017-02-02",
+    "year": 2017
+  },
+  {
+    "id": "S12E11",
+    "season": 12,
+    "episode": 11,
+    "title": "Regarding Dean",
+    "airdate": "2017-02-09",
+    "year": 2017
+  },
+  {
+    "id": "S12E12",
+    "season": 12,
+    "episode": 12,
+    "title": "Stuck in the Middle (With You)",
+    "airdate": "2017-02-16",
+    "year": 2017
+  },
+  {
+    "id": "S12E13",
+    "season": 12,
+    "episode": 13,
+    "title": "Family Feud",
+    "airdate": "2017-02-23",
+    "year": 2017
+  },
+  {
+    "id": "S12E14",
+    "season": 12,
+    "episode": 14,
+    "title": "The Raid",
+    "airdate": "2017-03-02",
+    "year": 2017
+  },
+  {
+    "id": "S12E15",
+    "season": 12,
+    "episode": 15,
+    "title": "Somewhere Between Heaven and Hell",
+    "airdate": "2017-03-09",
+    "year": 2017
+  },
+  {
+    "id": "S12E16",
+    "season": 12,
+    "episode": 16,
+    "title": "Ladies Drink Free",
+    "airdate": "2017-03-30",
+    "year": 2017
+  },
+  {
+    "id": "S12E17",
+    "season": 12,
+    "episode": 17,
+    "title": "The British Invasion",
+    "airdate": "2017-04-06",
+    "year": 2017
+  },
+  {
+    "id": "S12E18",
+    "season": 12,
+    "episode": 18,
+    "title": "The Memory Remains",
+    "airdate": "2017-04-13",
+    "year": 2017
+  },
+  {
+    "id": "S12E19",
+    "season": 12,
+    "episode": 19,
+    "title": "The Future",
+    "airdate": "2017-04-27",
+    "year": 2017
+  },
+  {
+    "id": "S12E20",
+    "season": 12,
+    "episode": 20,
+    "title": "Twigs & Twine & Tasha Banes",
+    "airdate": "2017-05-04",
+    "year": 2017
+  },
+  {
+    "id": "S12E21",
+    "season": 12,
+    "episode": 21,
+    "title": "There's Something About Mary",
+    "airdate": "2017-05-11",
+    "year": 2017
+  },
+  {
+    "id": "S12E22",
+    "season": 12,
+    "episode": 22,
+    "title": "Who We Are",
+    "airdate": "2017-05-18",
+    "year": 2017
+  },
+  {
+    "id": "S12E23",
+    "season": 12,
+    "episode": 23,
+    "title": "All Along the Watchtower",
+    "airdate": "2017-05-18",
+    "year": 2017
+  },
+  {
+    "id": "S13E01",
+    "season": 13,
+    "episode": 1,
+    "title": "Lost and Found",
+    "airdate": "2017-10-12",
+    "year": 2017
+  },
+  {
+    "id": "S13E02",
+    "season": 13,
+    "episode": 2,
+    "title": "The Rising Son",
+    "airdate": "2017-10-19",
+    "year": 2017
+  },
+  {
+    "id": "S13E03",
+    "season": 13,
+    "episode": 3,
+    "title": "Patience",
+    "airdate": "2017-10-26",
+    "year": 2017
+  },
+  {
+    "id": "S13E04",
+    "season": 13,
+    "episode": 4,
+    "title": "The Big Empty",
+    "airdate": "2017-11-02",
+    "year": 2017
+  },
+  {
+    "id": "S13E05",
+    "season": 13,
+    "episode": 5,
+    "title": "Advanced Thanatology",
+    "airdate": "2017-11-09",
+    "year": 2017
+  },
+  {
+    "id": "S13E06",
+    "season": 13,
+    "episode": 6,
+    "title": "Tombstone",
+    "airdate": "2017-11-16",
+    "year": 2017
+  },
+  {
+    "id": "S13E07",
+    "season": 13,
+    "episode": 7,
+    "title": "War of the Worlds",
+    "airdate": "2017-11-23",
+    "year": 2017
+  },
+  {
+    "id": "S13E08",
+    "season": 13,
+    "episode": 8,
+    "title": "The Scorpion and the Frog",
+    "airdate": "2017-11-30",
+    "year": 2017
+  },
+  {
+    "id": "S13E09",
+    "season": 13,
+    "episode": 9,
+    "title": "The Bad Place",
+    "airdate": "2017-12-07",
+    "year": 2017
+  },
+  {
+    "id": "S13E10",
+    "season": 13,
+    "episode": 10,
+    "title": "Wayward Sisters",
+    "airdate": "2018-01-18",
+    "year": 2018
+  },
+  {
+    "id": "S13E11",
+    "season": 13,
+    "episode": 11,
+    "title": "Breakdown",
+    "airdate": "2018-01-25",
+    "year": 2018
+  },
+  {
+    "id": "S13E12",
+    "season": 13,
+    "episode": 12,
+    "title": "Various & Sundry Villains",
+    "airdate": "2018-02-01",
+    "year": 2018
+  },
+  {
+    "id": "S13E13",
+    "season": 13,
+    "episode": 13,
+    "title": "Devil's Bargain",
+    "airdate": "2018-02-08",
+    "year": 2018
+  },
+  {
+    "id": "S13E14",
+    "season": 13,
+    "episode": 14,
+    "title": "Good Intentions",
+    "airdate": "2018-03-01",
+    "year": 2018
+  },
+  {
+    "id": "S13E15",
+    "season": 13,
+    "episode": 15,
+    "title": "A Most Holy Man",
+    "airdate": "2018-03-08",
+    "year": 2018
+  },
+  {
+    "id": "S13E16",
+    "season": 13,
+    "episode": 16,
+    "title": "Scoobynatural",
+    "airdate": "2018-03-29",
+    "year": 2018
+  },
+  {
+    "id": "S13E17",
+    "season": 13,
+    "episode": 17,
+    "title": "The Thing",
+    "airdate": "2018-04-05",
+    "year": 2018
+  },
+  {
+    "id": "S13E18",
+    "season": 13,
+    "episode": 18,
+    "title": "Bring 'em Back Alive",
+    "airdate": "2018-04-12",
+    "year": 2018
+  },
+  {
+    "id": "S13E19",
+    "season": 13,
+    "episode": 19,
+    "title": "Funeralia",
+    "airdate": "2018-04-19",
+    "year": 2018
+  },
+  {
+    "id": "S13E20",
+    "season": 13,
+    "episode": 20,
+    "title": "Unfinished Business",
+    "airdate": "2018-04-26",
+    "year": 2018
+  },
+  {
+    "id": "S13E21",
+    "season": 13,
+    "episode": 21,
+    "title": "Beat the Devil",
+    "airdate": "2018-05-03",
+    "year": 2018
+  },
+  {
+    "id": "S13E22",
+    "season": 13,
+    "episode": 22,
+    "title": "Exodus",
+    "airdate": "2018-05-10",
+    "year": 2018
+  },
+  {
+    "id": "S13E23",
+    "season": 13,
+    "episode": 23,
+    "title": "Let the Good Times Roll",
+    "airdate": "2018-05-17",
+    "year": 2018
+  },
+  {
+    "id": "S14E01",
+    "season": 14,
+    "episode": 1,
+    "title": "Stranger in a Strange Land",
+    "airdate": "2018-10-11",
+    "year": 2018
+  },
+  {
+    "id": "S14E02",
+    "season": 14,
+    "episode": 2,
+    "title": "Gods and Monsters",
+    "airdate": "2018-10-18",
+    "year": 2018
+  },
+  {
+    "id": "S14E03",
+    "season": 14,
+    "episode": 3,
+    "title": "The Scar",
+    "airdate": "2018-10-25",
+    "year": 2018
+  },
+  {
+    "id": "S14E04",
+    "season": 14,
+    "episode": 4,
+    "title": "Mint Condition",
+    "airdate": "2018-11-01",
+    "year": 2018
+  },
+  {
+    "id": "S14E05",
+    "season": 14,
+    "episode": 5,
+    "title": "Nightmare Logic",
+    "airdate": "2018-11-08",
+    "year": 2018
+  },
+  {
+    "id": "S14E06",
+    "season": 14,
+    "episode": 6,
+    "title": "Optimism",
+    "airdate": "2018-11-15",
+    "year": 2018
+  },
+  {
+    "id": "S14E07",
+    "season": 14,
+    "episode": 7,
+    "title": "Unhuman Nature",
+    "airdate": "2018-11-29",
+    "year": 2018
+  },
+  {
+    "id": "S14E08",
+    "season": 14,
+    "episode": 8,
+    "title": "Byzantium",
+    "airdate": "2018-12-06",
+    "year": 2018
+  },
+  {
+    "id": "S14E09",
+    "season": 14,
+    "episode": 9,
+    "title": "The Spear",
+    "airdate": "2018-12-13",
+    "year": 2018
+  },
+  {
+    "id": "S14E10",
+    "season": 14,
+    "episode": 10,
+    "title": "Nihilism",
+    "airdate": "2019-01-17",
+    "year": 2019
+  },
+  {
+    "id": "S14E11",
+    "season": 14,
+    "episode": 11,
+    "title": "Damaged Goods",
+    "airdate": "2019-01-24",
+    "year": 2019
+  },
+  {
+    "id": "S14E12",
+    "season": 14,
+    "episode": 12,
+    "title": "Prophet and Loss",
+    "airdate": "2019-01-31",
+    "year": 2019
+  },
+  {
+    "id": "S14E13",
+    "season": 14,
+    "episode": 13,
+    "title": "Lebanon",
+    "airdate": "2019-02-07",
+    "year": 2019
+  },
+  {
+    "id": "S14E14",
+    "season": 14,
+    "episode": 14,
+    "title": "Ouroboros",
+    "airdate": "2019-03-07",
+    "year": 2019
+  },
+  {
+    "id": "S14E15",
+    "season": 14,
+    "episode": 15,
+    "title": "Peace of Mind",
+    "airdate": "2019-03-14",
+    "year": 2019
+  },
+  {
+    "id": "S14E16",
+    "season": 14,
+    "episode": 16,
+    "title": "Don't Go in the Woods",
+    "airdate": "2019-03-21",
+    "year": 2019
+  },
+  {
+    "id": "S14E17",
+    "season": 14,
+    "episode": 17,
+    "title": "Game Night",
+    "airdate": "2019-04-04",
+    "year": 2019
+  },
+  {
+    "id": "S14E18",
+    "season": 14,
+    "episode": 18,
+    "title": "Absence",
+    "airdate": "2019-04-11",
+    "year": 2019
+  },
+  {
+    "id": "S14E19",
+    "season": 14,
+    "episode": 19,
+    "title": "Jack in the Box",
+    "airdate": "2019-04-18",
+    "year": 2019
+  },
+  {
+    "id": "S14E20",
+    "season": 14,
+    "episode": 20,
+    "title": "Moriah",
+    "airdate": "2019-04-25",
+    "year": 2019
+  },
+  {
+    "id": "S15E01",
+    "season": 15,
+    "episode": 1,
+    "title": "Back and to the Future",
+    "airdate": "2019-10-10",
+    "year": 2019
+  },
+  {
+    "id": "S15E02",
+    "season": 15,
+    "episode": 2,
+    "title": "Raising Hell",
+    "airdate": "2019-10-17",
+    "year": 2019
+  },
+  {
+    "id": "S15E03",
+    "season": 15,
+    "episode": 3,
+    "title": "The Rupture",
+    "airdate": "2019-10-24",
+    "year": 2019
+  },
+  {
+    "id": "S15E04",
+    "season": 15,
+    "episode": 4,
+    "title": "Atomic Monsters",
+    "airdate": "2019-11-07",
+    "year": 2019
+  },
+  {
+    "id": "S15E05",
+    "season": 15,
+    "episode": 5,
+    "title": "Proverbs 17:3",
+    "airdate": "2019-11-14",
+    "year": 2019
+  },
+  {
+    "id": "S15E06",
+    "season": 15,
+    "episode": 6,
+    "title": "Golden Time",
+    "airdate": "2019-11-21",
+    "year": 2019
+  },
+  {
+    "id": "S15E07",
+    "season": 15,
+    "episode": 7,
+    "title": "Last Call",
+    "airdate": "2019-12-05",
+    "year": 2019
+  },
+  {
+    "id": "S15E08",
+    "season": 15,
+    "episode": 8,
+    "title": "Our Father, Who Aren't in Heaven",
+    "airdate": "2019-12-12",
+    "year": 2019
+  },
+  {
+    "id": "S15E09",
+    "season": 15,
+    "episode": 9,
+    "title": "The Trap",
+    "airdate": "2020-01-16",
+    "year": 2020
+  },
+  {
+    "id": "S15E10",
+    "season": 15,
+    "episode": 10,
+    "title": "The Heroes' Journey",
+    "airdate": "2020-01-23",
+    "year": 2020
+  },
+  {
+    "id": "S15E11",
+    "season": 15,
+    "episode": 11,
+    "title": "The Gamblers",
+    "airdate": "2020-01-30",
+    "year": 2020
+  },
+  {
+    "id": "S15E12",
+    "season": 15,
+    "episode": 12,
+    "title": "Galaxy Brain",
+    "airdate": "2020-03-16",
+    "year": 2020
+  },
+  {
+    "id": "S15E13",
+    "season": 15,
+    "episode": 13,
+    "title": "Destiny's Child",
+    "airdate": "2020-03-23",
+    "year": 2020
+  },
+  {
+    "id": "S15E14",
+    "season": 15,
+    "episode": 14,
+    "title": "Last Holiday",
+    "airdate": "2020-10-08",
+    "year": 2020
+  },
+  {
+    "id": "S15E15",
+    "season": 15,
+    "episode": 15,
+    "title": "Gimme Shelter",
+    "airdate": "2020-10-15",
+    "year": 2020
+  },
+  {
+    "id": "S15E16",
+    "season": 15,
+    "episode": 16,
+    "title": "Drag Me Away (From You)",
+    "airdate": "2020-10-22",
+    "year": 2020
+  },
+  {
+    "id": "S15E17",
+    "season": 15,
+    "episode": 17,
+    "title": "Unity",
+    "airdate": "2020-10-29",
+    "year": 2020
+  },
+  {
+    "id": "S15E18",
+    "season": 15,
+    "episode": 18,
+    "title": "Despair",
+    "airdate": "2020-11-05",
+    "year": 2020
+  },
+  {
+    "id": "S15E19",
+    "season": 15,
+    "episode": 19,
+    "title": "Inherit the Earth",
+    "airdate": "2020-11-12",
+    "year": 2020
+  },
+  {
+    "id": "S15E20",
+    "season": 15,
+    "episode": 20,
+    "title": "Carry On",
+    "airdate": "2020-11-19",
+    "year": 2020
+  }
+]
